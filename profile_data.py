@@ -2,6 +2,7 @@
 # icon: tiktok | instagram | telegram | email | github | book
 
 PROFILE = {
+    "site_url": "https://biyaskaa.github.io/biyaslan/",
     "name": "Mokaev Biyaslan",
     "role": "Python Backend Developer · Digital Creator",
     "photo": "photo.jpg",

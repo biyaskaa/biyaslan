@@ -3,22 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#29508a">
   <title>{{ p.name }} — {{ p.role }}</title>
   <meta name="description" content="{{ p.lead }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ p.site_url }}">
   <meta property="og:title" content="{{ p.name }}">
   <meta property="og:description" content="{{ p.role }}">
-  <meta property="og:image" content="static/{{ p.photo }}?v={{ v }}">
+  <meta property="og:image" content="{{ p.site_url }}static/{{ p.photo }}?v={{ v }}">
   <link rel="icon" href="static/{{ p.photo }}?v={{ v }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/style.css?v={{ v }}">
 </head>
 <body>
+  <canvas id="sky" class="sky" aria-hidden="true"></canvas>
+
   <main class="card">
     <header class="hero">
-      <div class="avatar">
-        {% if p.photo %}<img src="static/{{ p.photo }}?v={{ v }}" alt="{{ p.name }}">{% else %}<span>{{ p.name[0] }}</span>{% endif %}
+      <div class="arch">
+        <div class="arch-frame">
+          {% if p.photo %}<img src="static/{{ p.photo }}?v={{ v }}" width="640" height="800" alt="{{ p.name }}">{% endif %}
+        </div>
       </div>
       <h1>{{ p.name }}</h1>
       <p class="role">{{ p.role }}</p>
@@ -59,5 +66,7 @@
 
     <footer>© {{ p.name }}</footer>
   </main>
+
+  <script src="static/sky.js?v={{ v }}" defer></script>
 </body>
 </html>
