@@ -1,5 +1,5 @@
 # Все данные визитки в одном месте.
-# icon: tiktok | instagram | telegram | email | github | book
+# icon: tiktok | telegram | email | github | book
 
 PROFILE = {
     "site_url": "https://biyaskaa.github.io/biyaslan/",
@@ -16,7 +16,7 @@ PROFILE = {
         {
             "icon": "spark",
             "title": "Контент",
-            "items": ["AI-проекты в TikTok и Instagram", "Анимационные хоррор-истории", "Переводы литературы на карачаево-балкарский"],
+            "items": ["AI-проекты в TikTok", "Анимационные хоррор-истории", "Переводы литературы на карачаево-балкарский"],
         },
     ],
     "groups": [
@@ -25,8 +25,6 @@ PROFILE = {
             "links": [
                 {"icon": "tiktok", "label": "TikTok", "name": "𝐄𝐥𝐢𝐲𝐚𝐡", "handle": "@biyaskk",
                  "url": "https://www.tiktok.com/@biyaskk"},
-                {"icon": "instagram", "label": "Instagram", "name": "𝐄𝐥𝐢𝐲𝐚𝐡", "handle": "@dev.mokaev",
-                 "url": "https://www.instagram.com/dev.mokaev"},
             ],
         },
         {
@@ -37,8 +35,6 @@ PROFILE = {
                 {"icon": "book", "label": "Сайт", "name": "Asson Antheneum",
                  "handle": "переводы на карачаево-балкарский",
                  "url": "https://biyaskaa.github.io/Asson-Antheneum/"},
-                {"icon": "instagram", "label": "Instagram", "name": "dr.mokaeva", "handle": "@dr.mokaevaa",
-                 "url": "https://www.instagram.com/dr.mokaevaa"},
             ],
         },
         {

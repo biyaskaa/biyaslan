@@ -269,7 +269,6 @@ h1 {
 }
 .links a:hover .link-icon { transform: scale(1.06); }
 .icon-tiktok    { background: linear-gradient(135deg, #0f233c, #1d3a63); }
-.icon-instagram { background: linear-gradient(135deg, #29508a, #1d3a63); }
 .icon-telegram  { background: linear-gradient(135deg, #3c6aa6, #29508a); }
 .icon-email     { background: linear-gradient(135deg, #1d3a63, #12233f); }
 .icon-book      { background: linear-gradient(135deg, #5f7aa3, #3c5a8a); }
